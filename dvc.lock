@@ -1,0 +1,18 @@
+schema: '2.0'
+stages:
+  clean:
+    cmd: python src/clean.py
+    deps:
+    - path: data/raw.csv
+      hash: md5
+      md5: 0e7d54b90b3dd6b891a1f1bb0497350c
+      size: 99
+    - path: src/clean.py
+      hash: md5
+      md5: 98bf8e50787efc9021a078a65666cbeb
+      size: 468
+    outs:
+    - path: data/processed.csv
+      hash: md5
+      md5: a9ef0ffaae4084765a526e5b4238a24b
+      size: 109
