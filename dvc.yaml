@@ -1,0 +1,8 @@
+stages:
+  clean:
+    cmd: python src/clean.py
+    deps:
+      - src/clean.py
+      - data/raw.csv
+    outs:
+      - data/processed.csv
